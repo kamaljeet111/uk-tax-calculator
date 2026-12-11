@@ -4,6 +4,7 @@ A small Python project that works out UK income tax, National Insurance and stud
 
 **Tax year modelled:** 2025/26
 **Region:** England, Wales and Northern Ireland (rest-of-UK rates)
+
 **Status:** Work in progress. Rates must be checked against gov.uk before you rely on any output.
 
 > This is a learning project. It is not tax advice, it is not official HMRC software, and it should not be used for filing a tax return.
